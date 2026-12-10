@@ -31,6 +31,7 @@ FotoVault está pensado para sistemas Linux y necesita:
 - `find`.
 - `sort`.
 - `mktemp`.
+- **Contraseña de 64 caracteres**
 
 En distribuciones basadas en Debian:
 
@@ -132,7 +133,7 @@ FOTOVAULT_PASSWORD
 )"
 ```
 
-Sustituye el texto de ejemplo por una contraseña aleatoria generada con un gestor de contraseñas.
+Sustituye el texto de ejemplo por una contraseña aleatoria generada con un gestor de contraseñas **de 64 caracteres**.
 
 **Advertencia de seguridad:**
 
